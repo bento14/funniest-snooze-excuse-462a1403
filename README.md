@@ -11,3 +11,9 @@ Candidate generation (25 lines), the sliced rubric, the head-to-head
 gate, and the 5-pass edit are recorded in `CANDIDATES.md`.
 
 Run: `python3 main.py`
+
+![make.fun](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403.svg)
+![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/bento14/funniest-snooze-excuse-462a1403/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/bento14/funniest-snooze-excuse-462a1403/reward.svg)
+
+Bounty: [bounty page](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
