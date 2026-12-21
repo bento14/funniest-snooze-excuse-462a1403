@@ -5,10 +5,12 @@ Entry for the Make.fun competition
 
 `main.py` writes one sentence to `/output/entry.txt`: a sleepy person
 bargaining with their alarm for five more minutes, on the grounds that
-dream-them already got up, got dressed, and left.
+yesterday-me hired the alarm, he doesn't live here anymore, so the
+terms are up for renegotiation. (v2: replaces the v1 dream-me line,
+which fell from rank 1781 to 3243 between blind rounds.)
 
 Candidate generation (25 lines), the sliced rubric, the head-to-head
-gate, and the 5-pass edit are recorded in `CANDIDATES.md`.
+gate against v1, and the 5-pass edit are recorded in `CANDIDATES.md`.
 
 Run: `python3 main.py`
 
